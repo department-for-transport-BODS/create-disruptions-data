@@ -163,7 +163,7 @@ export const SiriGeneratorStack = ({ stack }: StackContext) => {
         handler: "packages/siri-sx-validator/index.main",
         timeout: 60,
         memorySize: 1536,
-        runtime: "python3.11",
+        runtime: "python3.14",
         enableLiveDev: false,
         python: { noDocker: isUserEnv(stack.stage) },
     });

@@ -1,1 +1,1 @@
-xmlschema==2.2.1
+xmlschema==2.5.1

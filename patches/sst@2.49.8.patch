@@ -1,0 +1,45 @@
+diff --git a/constructs/Function.d.ts b/constructs/Function.d.ts
+index 7b16617e2c3a58b4f102b7a6de7f64c5cfe62225..20f483c9b7fda8b0b35a66ae6ed6e6284adce9b7 100644
+--- a/constructs/Function.d.ts
++++ b/constructs/Function.d.ts
+@@ -26,6 +26,7 @@ declare const supportedRuntimes: {
+     "python3.11": CDKRuntime;
+     "python3.12": CDKRuntime;
+     "python3.13": CDKRuntime;
++    "python3.14": CDKRuntime;
+     "dotnetcore3.1": CDKRuntime;
+     dotnet6: CDKRuntime;
+     dotnet8: CDKRuntime;
+@@ -799,7 +800,7 @@ export declare class Function extends CDKFunction implements SSTConstruct {
+         type: "Function";
+         data: {
+             arn: string;
+-            runtime: "container" | "rust" | "nodejs16.x" | "nodejs18.x" | "nodejs20.x" | "nodejs22.x" | "nodejs24.x" | "python3.7" | "python3.8" | "python3.9" | "python3.10" | "python3.11" | "python3.12" | "python3.13" | "dotnetcore3.1" | "dotnet6" | "dotnet8" | "java8" | "java11" | "java17" | "java21" | "go1.x" | "go" | undefined;
++            runtime: "container" | "rust" | "nodejs16.x" | "nodejs18.x" | "nodejs20.x" | "nodejs22.x" | "nodejs24.x" | "python3.7" | "python3.8" | "python3.9" | "python3.10" | "python3.11" | "python3.12" | "python3.13" | "python3.14" | "dotnetcore3.1" | "dotnet6" | "dotnet8" | "java8" | "java11" | "java17" | "java21" | "go1.x" | "go" | undefined;
+             handler: string | undefined;
+             missingSourcemap: boolean | undefined;
+             localId: string;
+diff --git a/constructs/Function.js b/constructs/Function.js
+index 6ed9cb693b99c1af2bfe311ac1c1f7bae6032f35..871f7f9cb312e8c96374f5535121bee46e0a1b5a 100644
+--- a/constructs/Function.js
++++ b/constructs/Function.js
+@@ -45,6 +45,7 @@ const supportedRuntimes = {
+     "python3.11": CDKRuntime.PYTHON_3_11,
+     "python3.12": CDKRuntime.PYTHON_3_12,
+     "python3.13": CDKRuntime.PYTHON_3_13,
++    "python3.14": CDKRuntime.PYTHON_3_14,
+     "dotnetcore3.1": CDKRuntime.DOTNET_CORE_3_1,
+     dotnet6: CDKRuntime.DOTNET_6,
+     dotnet8: CDKRuntime.DOTNET_8,
+diff --git a/runtime/handlers/python.js b/runtime/handlers/python.js
+index 932a164ae93ad2299f21fd6eafc2a41916510214..a64d95955fa912a5c9d4483377fabca9a23c58de 100644
+--- a/runtime/handlers/python.js
++++ b/runtime/handlers/python.js
+@@ -16,6 +16,7 @@ const RUNTIME_MAP = {
+     "python3.11": Runtime.PYTHON_3_11,
+     "python3.12": Runtime.PYTHON_3_12,
+     "python3.13": Runtime.PYTHON_3_13,
++    "python3.14": Runtime.PYTHON_3_14,
+ };
+ export const usePythonHandler = () => {
+     const processes = new Map();

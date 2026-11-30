@@ -371,7 +371,7 @@ export const RefDataStepFunctionStack = ({ stack }: StackContext) => {
             securityGroups: [lambdaSg],
             timeout: 600,
             memorySize: 2048,
-            runtime: "python3.12",
+            runtime: "python3.14",
             reservedConcurrentExecutions: 50,
             logRetention: stack.stage === "prod" ? "one_month" : "two_weeks",
             environment: {

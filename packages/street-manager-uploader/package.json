@@ -9,7 +9,7 @@
     "devDependencies": {
         "@types/aws-lambda": "^8.10.110",
         "@types/node": "^18.13.0",
-        "vitest": "^3.0.5"
+        "vitest": "^4.1.11"
     },
     "dependencies": {
         "@create-disruptions-data/shared-ts": "workspace:^",

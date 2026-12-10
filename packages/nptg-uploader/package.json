@@ -11,7 +11,7 @@
         "@types/bluebird": "^3.5.42",
         "@types/node": "^18.13.0",
         "@types/xml2js": "^0.4.14",
-        "vitest": "^3.0.5"
+        "vitest": "^4.1.11"
     },
     "dependencies": {
         "bluebird": "^3.7.2",
